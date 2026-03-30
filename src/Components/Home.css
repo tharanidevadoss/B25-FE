@@ -1,0 +1,15 @@
+body{
+    background-image: url('https://media.istockphoto.com/id/1468757785/photo/human-resources-and-management-concept-employee-must-complete-the-online-survey-form-marked.jpg?s=612x612&w=0&k=20&c=pw8CEktSVEQUF1NXxNRN2vplQ2ZKvRmuSGJqyktRd54=');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+div h1{
+    margin-top: 50px;
+    margin-left:450px;
+    color: rgb(24, 24, 68);
+}
+nav ul{
+    margin-top: 200px;
+    margin-left: 450px;
+}
